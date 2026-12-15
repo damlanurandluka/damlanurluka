@@ -34,6 +34,7 @@
             sans: ['"Noto Sans"', 'sans-serif'],
             script: ['"Alex Brush"', 'cursive'],
             starwars: ['"Star Jedi"', 'sans-serif'],
+            harrypotter: ['"Cinzel Decorative"', 'serif'],
             hungergames: ['"Michroma"', 'sans-serif'],
           }
         }
@@ -232,8 +233,8 @@
             <p class="text-sm sm:text-base text-richSage font-serif mt-3">
               Friday, 27 August 2027 &middot; 13:00
             </p>
-            <p class="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-darkSage font-semibold mt-1 font-sans">
-              Bringing our forces together
+            <p class="font-starwars text-xs sm:text-sm tracking-[0.22em] lowercase text-darkSage mt-2">
+              bringing our forces together
             </p>
           </div>
 
@@ -259,6 +260,9 @@
 
           <!-- Desktop Placement: Story Text -->
           <div class="hidden lg:block pt-3 border-t border-sageGreen/60 space-y-3 text-sm leading-relaxed text-darkSage font-sans max-w-xl">
+            <h2 class="font-harrypotter text-lg text-richSage tracking-wider">
+              Our Story
+            </h2>
             <p>
               It started six years ago when our paths crossed in Sweden. Since then, we decided to join forces, graduate school, and narrowly dodge a one-way ticket to Azkaban by making the jump to build our new home in the Netherlands alongside our beloved cats, Obi and Stitch.
             </p>
@@ -269,7 +273,7 @@
         </div>
 
         <!-- RIGHT COLUMN: Wanted Poster Card -->
-        <div class="order-2 lg:col-span-5 flex justify-center">
+        <div class="order-2 lg:col-span-5 flex flex-col items-center justify-center">
           <div class="relative w-full max-w-[300px] sm:max-w-[340px] lg:max-w-[360px]">
             <div class="overflow-hidden rounded-2xl p-1.5 bg-[#5e6553]/20 border border-oliveSoft/40 shadow-xl">
               <img 
@@ -280,11 +284,17 @@
                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80';"
               />
             </div>
+            <p class="font-harrypotter text-[11px] tracking-[0.2em] text-darkSage text-center mt-2.5">
+              Undesirable No. 1 &amp; No. 2
+            </p>
           </div>
         </div>
 
         <!-- Mobile-Only Placement: Story Text (Appears under the photo) -->
         <div class="order-3 lg:hidden col-span-1 text-center space-y-3 text-sm leading-relaxed text-darkSage font-sans px-2 pt-2 border-t border-sageGreen/40">
+          <h2 class="font-harrypotter text-lg text-richSage tracking-wider">
+            Our Story
+          </h2>
           <p>
             It started six years ago when our paths crossed in Sweden. Since then, we decided to join forces, graduate school, and narrowly dodge a one-way ticket to Azkaban by making the jump to build our new home in the Netherlands alongside our beloved cats, Obi and Stitch.
           </p>
@@ -296,7 +306,7 @@
       </div>
     </section>
 
-        <!-- MASTER PLAN SECTION (MUDHORN EGG / STILL HATCHING) -->
+    <!-- MASTER PLAN SECTION (MUDHORN EGG / STILL HATCHING) -->
     <section id="timeline" class="py-20 px-6 bg-transparent border-t border-sageGreen/40">
       <div class="max-w-3xl mx-auto text-center">
         
@@ -335,7 +345,7 @@
               <circle cx="28" cy="49" r="1.8" fill="#c2c395" opacity="0.55"/>
               <circle cx="44" cy="83" r="2.4" fill="#c2c395" opacity="0.5"/>
               <!-- Glowing Crack Line (Revealed on Tap) -->
-              <path id="eggCrack" d="M14 54L26 49L36 58L48 48L59 57L72 52" stroke="#fffaf2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0; transition: opacity 0.3s ease;"/>
+              <path id="eggCrack" d="M14 54L26 49L36 58L48 48L59 57L72 52" stroke="#DCE5D6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0; transition: opacity 0.3s ease;"/>
             </svg>
           </div>
 
@@ -354,21 +364,21 @@
             <span>Tap to inspect the egg</span>
           </p>
 
-          <!-- Hidden Secret Message Revealed on Tap (All Same White Color, No Bold) -->
-          <div id="eggSecret" class="hidden mt-6 pt-6 border-t border-oliveSoft/30 text-left sm:text-center space-y-3 font-sans font-normal text-[#fffaf2]">
-            <div class="inline-block px-3 py-1 rounded bg-[#5e6553]/80 border border-oliveSoft/40 text-[10px] font-mono uppercase tracking-[0.2em] text-[#fffaf2]">
+          <!-- Hidden Secret Message Revealed on Tap (All Light Green Page Background Color, No Bold) -->
+          <div id="eggSecret" class="hidden mt-6 pt-6 border-t border-oliveSoft/30 text-left sm:text-center space-y-3 font-sans font-normal text-softSage">
+            <div class="inline-block px-3 py-1 rounded bg-[#5e6553]/80 border border-oliveSoft/40 text-[10px] font-mono uppercase tracking-[0.2em] text-softSage">
               Scan Complete
             </div>
 
-            <p class="text-sm text-[#fffaf2] leading-relaxed">
+            <p class="text-sm text-softSage leading-relaxed">
               The Master Plan is still in the making under the watchful eyes of Jedi Gamemakers Obi &amp; Stitch!
             </p>
 
-            <p class="text-sm text-[#fffaf2] leading-relaxed">
-             Roughly planned, the day begins around 13:00 at Odapark and continues later at our home in Leunen.
+            <p class="text-sm text-softSage leading-relaxed">
+              Roughly planned, the day begins around 13:00 at Odapark and continues later at our home in Leunen.
             </p>
 
-            <p class="text-xs text-[#fffaf2] italic pt-1">
+            <p class="text-xs text-softSage italic pt-1">
               Your official day schedule will be transmitted 1–2 months before August 27, 2027.
             </p>
           </div>
@@ -403,7 +413,7 @@
         
         <!-- Header -->
         <div class="text-center mb-14">
-          <span class="text-xs uppercase tracking-[0.25em] text-darkSage font-bold font-sans">Locations &amp; Travel</span>
+          <span class="font-starwars text-xs sm:text-sm tracking-[0.25em] lowercase text-darkSage block">locations &amp; travel</span>
           <h2 class="text-3xl sm:text-4xl text-richSage mt-2 font-semibold font-serif not-italic">The Coordinates</h2>
           <p class="text-darkSage text-xs sm:text-sm mt-2 font-sans">Transmit these coordinates to your droid (or Google Maps) to locate our bases.</p>
         </div>
@@ -535,7 +545,7 @@
     <!-- PHOTO GALLERY SECTION -->
     <section id="gallery" class="py-20 px-6 bg-transparent border-t border-sageGreen/40">
       <div class="max-w-3xl mx-auto text-center">
-        <span class="text-xs uppercase tracking-[0.25em] text-darkSage font-bold font-sans">Capture The Memories</span>
+        <span class="font-starwars text-xs sm:text-sm tracking-[0.25em] lowercase text-darkSage block">capture the memories</span>
         <h2 class="text-3xl sm:text-4xl text-richSage mt-2 mb-4 font-semibold font-serif not-italic">Shared Photo Library</h2>
         <p class="text-darkSage text-sm max-w-lg mx-auto mb-10 font-sans">
           We would love to see our celebration through your eyes. Drop your favorite candid moments, videos, and party selfies straight into our rebel databank.
@@ -799,7 +809,9 @@
     <section id="qa" class="py-20 px-6 bg-transparent border-t border-sageGreen/40">
       <div class="max-w-3xl mx-auto">
         <div class="text-center mb-14">
-          <span class="text-xs uppercase tracking-[0.25em] text-darkSage font-bold font-sans">Things you should know</span>
+          <span class="font-harrypotter text-xs sm:text-sm tracking-[0.22em] text-darkSage font-bold block">
+            Things You Should Know
+          </span>
           <h2 class="text-3xl sm:text-4xl text-richSage mt-2 font-semibold font-serif not-italic">Questions &amp; Answers</h2>
         </div>
 
