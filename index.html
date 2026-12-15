@@ -274,116 +274,145 @@
       </div>
     </section>
     
-<!-- TIMELINE SECTION (CLEAN AXIS LINE) -->
-    <section id="timeline" class="py-24 px-6 bg-transparent border-t border-sageGreen/40">
-      <div class="max-w-3xl mx-auto">
-        
-        <!-- Section Header -->
-        <div class="text-center mb-16">
-          <span class="text-xs uppercase tracking-[0.25em] text-darkSage font-bold font-sans">The Master Plan</span>
-          <h2 class="text-3xl sm:text-4xl text-richSage mt-2 font-semibold font-serif not-italic">The Timeline</h2>
-          <p class="text-darkSage text-xs sm:text-sm mt-2 font-sans">Welcome drinks served from 13:00 beneath the trees.</p>
-        </div>
+<!-- MASTER PLAN: CAPITOL PARACHUTE / UNIDENTIFIED POD SCANNER -->
+<div class="pod-card" id="podCard" onclick="scanMasterPlan()" role="button" tabindex="0" aria-expanded="false">
+  <div class="pod-visual" id="podVisual">
+    <!-- Custom Capitol Parachute + Silver Capsule SVG in Wedding Palette -->
+    <svg width="96" height="114" viewBox="0 0 96 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Parachute Canopy -->
+      <path d="M16 36C16 17 30 6 48 6C66 6 80 17 80 36C69 32 59 32 48 36C37 32 27 32 16 36Z" fill="#5E6553" fill-opacity="0.22" stroke="#2C3E2A" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Canopy Ribs -->
+      <path d="M35 8C32 18 32 26 33 34" stroke="#5E6553" stroke-width="1.5"/>
+      <path d="M48 6V36" stroke="#5E6553" stroke-width="1.5"/>
+      <path d="M61 8C64 18 64 26 63 34" stroke="#5E6553" stroke-width="1.5"/>
 
-        <!-- TIMELINE CONTAINER WITH CLEAN MINIMAL AXIS LINE -->
-        <div class="relative border-l-2 border-cardBg/60 ml-4 md:ml-32 space-y-12">
-          
-          <!-- Item 1: Ceremony -->
-          <div class="relative pl-8 sm:pl-10">
-            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cardBg border-4 border-softSage"></div>
-            <span class="md:absolute md:-left-32 md:text-right md:w-24 top-0.5 text-xs sm:text-sm font-semibold tracking-wider text-richSage block uppercase font-sans">14:00</span>
-            <div class="bg-cardBg p-6 rounded-2xl border border-oliveSoft/40 shadow-sm text-[#fffaf2]">
-              <h3 class="text-xl sm:text-2xl text-[#fffaf2] font-semibold flex items-center gap-2 font-serif not-italic">
-                <i class="fa-solid fa-heart text-oliveSoft text-sm"></i> Ceremony 
-              </h3>
-              <p class="text-xs text-oliveSoft font-bold uppercase tracking-wider mt-1 mb-2 font-sans">Odapark Theehuis, Venray</p>
-              <p class="text-xs sm:text-sm text-[#fffaf2]/90 leading-relaxed font-sans">
-                Silence your comlinks! We gather outdoors under the tall trees of Odapark for an intimate, relaxed ceremony as we say "I DO" and exchange vows.
-              </p>
-            </div>
-          </div>
+      <!-- Suspension Cords -->
+      <line x1="18" y1="36" x2="38" y2="66" stroke="#5E6553" stroke-width="1.4"/>
+      <line x1="33" y1="34" x2="43" y2="66" stroke="#5E6553" stroke-width="1.4"/>
+      <line x1="63" y1="34" x2="53" y2="66" stroke="#5E6553" stroke-width="1.4"/>
+      <line x1="78" y1="36" x2="58" y2="66" stroke="#5E6553" stroke-width="1.4"/>
 
-          <!-- Item 2: Reception -->
-          <div class="relative pl-8 sm:pl-10">
-            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cardBg border-4 border-softSage"></div>
-            <span class="md:absolute md:-left-32 md:text-right md:w-24 top-0.5 text-xs sm:text-sm font-semibold tracking-wider text-richSage block uppercase font-sans">15:00</span>
-            <div class="bg-cardBg p-6 rounded-2xl border border-oliveSoft/40 shadow-sm text-[#fffaf2]">
-              <h3 class="text-xl sm:text-2xl text-[#fffaf2] font-semibold flex items-center gap-2 font-serif not-italic">
-                <i class="fa-solid fa-heart text-oliveSoft text-sm"></i> Reception 
-              </h3>
-              <p class="text-xs text-oliveSoft font-bold uppercase tracking-wider mt-1 mb-2 font-sans">Odapark Theehuis, Venray</p>
-              <p class="text-xs sm:text-sm text-[#fffaf2]/90 leading-relaxed font-sans">
-                A scenic reception and mingling on the terrace. Some chances to snap photos with all of you among the woods (74th Hunger Games Arena vibes, but hopefully without tracker jackers).
-              </p>
-            </div>
-          </div>
+      <!-- Metal Capitol Capsule / Pod -->
+      <rect x="33" y="66" width="30" height="40" rx="15" fill="#eef2e6" stroke="#2C3E2A" stroke-width="2.4"/>
+      <!-- Capsule Seam & Scanner Core -->
+      <line x1="33" y1="86" x2="63" y2="86" stroke="#2C3E2A" stroke-width="2"/>
+      <circle id="podScannerLight" cx="48" cy="77" r="3.5" fill="#5E6553" style="transition: fill 0.3s ease, transform 0.3s ease;"/>
+      <!-- Tiny Paw-Print Emblem on Bottom Half -->
+      <circle cx="48" cy="96" r="2.2" fill="#5E6553" opacity="0.7"/>
+      <circle cx="44.5" cy="92.5" r="1.1" fill="#5E6553" opacity="0.7"/>
+      <circle cx="48" cy="91.5" r="1.1" fill="#5E6553" opacity="0.7"/>
+      <circle cx="51.5" cy="92.5" r="1.1" fill="#5E6553" opacity="0.7"/>
+    </svg>
+  </div>
 
-          <!-- Item 3: Dinner -->
-          <div class="relative pl-8 sm:pl-10">
-            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cardBg border-4 border-softSage"></div>
-            <span class="md:absolute md:-left-32 md:text-right md:w-24 top-0.5 text-xs sm:text-sm font-semibold tracking-wider text-richSage block uppercase font-sans">17:00</span>
-            <div class="bg-cardBg p-6 rounded-2xl border border-oliveSoft/40 shadow-sm text-[#fffaf2]">
-              <h3 class="text-xl sm:text-2xl text-[#fffaf2] font-semibold flex items-center gap-2 font-serif not-italic">
-                <i class="fa-solid fa-heart text-oliveSoft text-sm"></i> Dinner
-              </h3>
-              <p class="text-xs text-oliveSoft font-bold uppercase tracking-wider mt-1 mb-2 font-sans">Friethuis, Near Our Home</p>
-              <p class="text-xs sm:text-sm text-[#fffaf2]/90 leading-relaxed font-sans">
-                The ultimate Dutch comfort feast! We skip traditional catering and gather at our local friethuis for fresh hot fries, frikandellen, bitterballen, and snacks before heading over to our garden.
-              </p>
-            </div>
-          </div> 
+  <div class="pod-badge" id="podBadge">CAPITOL DROP // UNIDENTIFIED POD</div>
+  <h3 class="pod-title">The Master Plan</h3>
+  <p class="pod-hint" id="podHint">Unidentified pod: Still incubating... <strong>Tap to scan</strong></p>
 
-          <!-- Item 4: Backyard Party & Cats -->
-          <div class="relative pl-8 sm:pl-10">
-            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cardBg border-4 border-softSage"></div>
-            <span class="md:absolute md:-left-32 md:text-right md:w-24 top-0.5 text-xs sm:text-sm font-semibold tracking-wider text-richSage block uppercase font-sans">18:00</span>
-            <div class="bg-cardBg p-6 rounded-2xl border border-oliveSoft/40 shadow-sm text-[#fffaf2]">
-              <h3 class="text-xl sm:text-2xl text-[#fffaf2] font-semibold flex items-center gap-2 mb-2 font-serif not-italic">
-                <i class="fa-solid fa-heart text-oliveSoft text-sm"></i> Backyard Party
-              </h3>
-              <p class="text-xs text-oliveSoft font-bold uppercase tracking-wider mb-3 font-sans">Our Backyard, Leunen</p>
-              <p class="text-xs sm:text-sm text-[#fffaf2]/90 leading-relaxed mb-4 font-sans">
-                Cold drinks, festoon lights, good tunes, and dancing under the stars in our backyard.
-              </p>
+  <div class="pod-secret" id="podSecret">
+    <div class="scan-status">SCAN COMPLETE</div>
+    <p>
+      The Master Plan is still in the making under the watchful eyes of <strong>Gamemakers Obi &amp; Stitch</strong>!
+    </p>
+    <p style="margin-top: 10px;">
+      The day begins around <strong>13:00 (1:00 PM)</strong> at <strong>Odapark</strong> and continues later at <strong>our home in Leunen</strong>.
+    </p>
+    <p style="margin-top: 10px; font-size: 0.9em; color: #5E6553;">
+      <em>Your official hour-by-hour schedule will parachute in 1–2 months before the wedding.</em>
+    </p>
+  </div>
+</div>
 
-              <!-- Cat Note Badge -->
-              <div class="mb-5 p-3 rounded-xl bg-[#5e6553]/40 border border-oliveSoft/30 text-xs text-[#fffaf2]/85 leading-relaxed font-sans flex items-start gap-2.5">
-                <i class="fa-solid fa-shield-cat text-oliveSoft text-sm mt-0.5"></i>
-                <span><strong>Cat Comfort Note:</strong> With the party in full swing, Obi &amp; Stitch will be safely resting away from the noise and crowds at their grandparents' house!</span>
-              </div>
-              
-              <!-- Cat Cards (Obi & Stitch) -->
-              <div class="grid grid-cols-2 gap-3 sm:gap-4 items-stretch font-sans">
-                <div class="relative group overflow-hidden rounded-xl border border-oliveSoft/40 bg-[#5e6553]/60 p-2 flex flex-col items-center justify-between">
-                  <img 
-                    src="IMG_7811.jpeg" 
-                    alt="Obi the Jedi Cat" 
-                    class="w-full aspect-square object-cover rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300"
-                    onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=400&q=80';"
-                  />
-                  <span class="mt-2 text-xs font-semibold text-oliveSoft tracking-wider uppercase flex items-center gap-1 font-sans">
-                    <i class="fa-solid fa-paw text-[10px]"></i> Obi
-                  </span>
-                </div>
+<style>
+  .pod-card {
+    background-color: #eef2e6;
+    border: 1.5px solid #2C3E2A;
+    border-radius: 16px;
+    padding: 28px 22px;
+    text-align: center;
+    max-width: 500px;
+    margin: 24px auto;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: #2C3E2A;
+  }
+  .pod-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(44, 62, 42, 0.14);
+  }
+  .pod-visual {
+    display: inline-block;
+    margin-bottom: 6px;
+    animation: parachuteFloat 3.2s ease-in-out infinite;
+  }
+  .pod-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    letter-spacing: 0.13em;
+    font-weight: 700;
+    color: #eef2e6;
+    background-color: #5E6553;
+    padding: 4px 11px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .pod-title {
+    margin: 4px 0 6px;
+    font-size: 1.32rem;
+    color: #2C3E2A;
+  }
+  .pod-hint {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #5E6553;
+  }
+  .pod-secret {
+    display: none;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px dashed #5E6553;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    animation: podReveal 0.35s ease forwards;
+  }
+  .scan-status {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: #2C3E2A;
+    border: 1px solid #2C3E2A;
+    padding: 2px 9px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  .pod-card.is-open .pod-secret {
+    display: block;
+  }
+  .pod-card.is-open .pod-hint {
+    display: none;
+  }
+  @keyframes parachuteFloat {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-5px) rotate(1.5deg); }
+  }
+  @keyframes podReveal {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
 
-                <div class="relative group overflow-hidden rounded-xl border border-oliveSoft/40 bg-[#5e6553]/60 p-2 flex flex-col items-center justify-between">
-                  <img 
-                    src="stitch.jpeg" 
-                    alt="Stitch the Jedi Cat" 
-                    class="w-full aspect-square object-cover rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300"
-                    onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=400&q=80';"
-                  />
-                  <span class="mt-2 text-xs font-semibold text-oliveSoft tracking-wider uppercase flex items-center gap-1 font-sans">
-                    <i class="fa-solid fa-paw text-[10px]"></i> Stitch
-                  </span>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-
+<script>
+  function scanMasterPlan() {
+    const card = document.getElementById('podCard');
+    const light = document.getElementById('podScannerLight');
+    const badge = document.getElementById('podBadge');
+    const isOpen = card.classList.toggle('is-open');
+    card.setAttribute('aria-expanded', isOpen);
+    light.style.fill = isOpen ? '#2C3E2A' : '#5E6553';
+    badge.textContent = isOpen ? 'CAPITOL DROP // SCANNED' : 'CAPITOL DROP // UNIDENTIFIED POD';
+  }
+</script>
         <!-- Add to Calendar Buttons -->
         <div class="mt-16 flex flex-col sm:flex-row items-center justify-center gap-4 font-sans">
           <a 
