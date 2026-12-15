@@ -149,10 +149,10 @@
           <polygon points="0,0 400,0 200,150" />
         </svg>
 
-        <!-- Clean Header -->
+        <!-- Owl Post Header in Harry Potter Font -->
         <div class="absolute inset-x-0 top-6 text-center pointer-events-none">
-          <p class="text-[9px] sm:text-[10px] uppercase tracking-[0.35em] text-[#fffaf2]/85 font-sans font-light drop-shadow-sm">
-            open to reveal
+          <p class="font-harrypotter text-[9px] sm:text-[10px] tracking-[0.25em] text-[#fffaf2]/90 drop-shadow-sm">
+            Delivered by Owl Post
           </p>
         </div>
 
@@ -187,7 +187,7 @@
     <!-- NAVBAR -->
     <header class="fixed top-0 left-0 right-0 z-50 bg-softSage/90 backdrop-blur-md border-b border-sageGreen/40 transition-all duration-300" id="mainHeader">
       <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-        <a href="#hero" class="text-2xl sm:text-3xl font-script text-richSage hover:opacity-80 transition tracking-wide">
+        <a href="#hero" class="text-lg sm:text-xl font-harrypotter text-richSage hover:opacity-80 transition tracking-wider">
           Damlanur &amp; Luka
         </a>
         
@@ -415,7 +415,9 @@
         <div class="text-center mb-14">
           <span class="font-starwars text-xs sm:text-sm tracking-[0.25em] lowercase text-darkSage block">locations &amp; travel</span>
           <h2 class="text-3xl sm:text-4xl text-richSage mt-2 font-semibold font-serif not-italic">The Coordinates</h2>
-          <p class="text-darkSage text-xs sm:text-sm mt-2 font-sans">Transmit these coordinates to your droid (or Google Maps) to locate our bases.</p>
+          <p class="text-darkSage text-xs sm:text-sm mt-2 font-sans max-w-xl mx-auto leading-relaxed">
+            Transmit these coordinates to your droid (or Google Maps) to locate our bases. No Floo Powder or Portkeys available—stick to trains, planes, or Muggle cars.
+          </p>
         </div>
 
         <!-- 2 Main Cards: Odapark & Backyard -->
@@ -548,7 +550,7 @@
         <span class="font-starwars text-xs sm:text-sm tracking-[0.25em] lowercase text-darkSage block">capture the memories</span>
         <h2 class="text-3xl sm:text-4xl text-richSage mt-2 mb-4 font-semibold font-serif not-italic">Shared Photo Library</h2>
         <p class="text-darkSage text-sm max-w-lg mx-auto mb-10 font-sans">
-          We would love to see our celebration through your eyes. Drop your favorite candid moments, videos, and party selfies straight into our rebel databank.
+          We would love to see our celebration through your eyes. Help us fill our Pensieve with your favorite candid moments, videos, and party selfies straight into our rebel databank.
         </p>
 
         <div class="bg-cardBg rounded-3xl p-8 sm:p-10 border border-oliveSoft/40 shadow-lg text-[#fffaf2] flex flex-col items-center">
@@ -883,7 +885,7 @@
             </button>
             <div class="qa-content max-h-0 overflow-hidden transition-all duration-300 px-6 text-sm text-[#fffaf2]/90 leading-relaxed font-sans">
               <div class="pb-6 pt-2 border-t border-oliveSoft/20">
-                Dutch weather likes to keep everyone on their toes! If showers roll in, we will move smoothly under the covered veranda and warm rooms of Odapark Theehuis so everything stays cozy and dry.
+                No need to practice your <em>Impervius</em> charm—Dutch weather likes to keep everyone on their toes! If showers roll in, we will move smoothly under the covered veranda and warm rooms of Odapark Theehuis so everything stays cozy and dry.
               </div>
             </div>
           </div>
@@ -917,9 +919,18 @@
       </div>
     </section>
 
-    <!-- FOOTER -->
+    <!-- FOOTER (Interactive Mischief Managed Easter Egg) -->
     <footer class="py-12 px-6 text-center text-xs text-richSage uppercase tracking-widest border-t border-sageGreen/40">
-      <p class="font-script text-2xl text-richSage lowercase mb-2">save the date</p>
+      <p 
+        id="mischiefToggle" 
+        onclick="toggleMischief()" 
+        role="button" 
+        tabindex="0"
+        title="Tap to cast a spell"
+        class="font-script text-2xl text-richSage lowercase mb-2 cursor-pointer select-none hover:opacity-75 transition-all duration-300 inline-block"
+      >
+        save the date
+      </p>
       <p class="text-darkSage font-sans">27 August 2027 · Venray</p>
     </footer>
 
@@ -953,6 +964,25 @@
         egg.style.transform = 'scale(1)';
         badge.textContent = 'Still Hatching';
         card.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // 0b. Mischief Managed Footer Easter Egg
+    function toggleMischief() {
+      const el = document.getElementById('mischiefToggle');
+      if (!el) return;
+      const isManaged = el.dataset.managed === 'true';
+
+      if (!isManaged) {
+        el.dataset.managed = 'true';
+        el.textContent = 'Mischief Managed';
+        el.classList.remove('font-script', 'text-2xl', 'lowercase');
+        el.classList.add('font-harrypotter', 'text-base', 'tracking-[0.2em]');
+      } else {
+        el.dataset.managed = 'false';
+        el.textContent = 'save the date';
+        el.classList.remove('font-harrypotter', 'text-base', 'tracking-[0.2em]');
+        el.classList.add('font-script', 'text-2xl', 'lowercase');
       }
     }
 
