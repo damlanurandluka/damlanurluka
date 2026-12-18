@@ -94,90 +94,56 @@
 </head>
 <body class="bg-softSage antialiased text-darkSage min-h-screen">
 
-  <!-- LUXURY STATIONERY ENVELOPE GATEKEEPER -->
-  <div id="gatekeeper" class="fixed inset-0 z-[9999] flex items-center justify-center bg-[#dbe2d4] px-4 overflow-hidden transition-all duration-700 select-none">
-    
-    <!-- Envelope Interactive Container -->
-    <div class="relative w-full max-w-[420px] aspect-[4/3] transition-transform duration-700 cursor-pointer" id="envelopeContainer">
-      
-      <!-- Back Lining of Envelope -->
-      <div class="absolute inset-0 bg-[#8c977d] rounded-2xl shadow-2xl border border-[#7a856c]"></div>
+<!-- REBEL HOLOTERMINAL GATEKEEPER -->
+  <div id="gatekeeper" class="fixed inset-0 z-[9999] flex items-center justify-center bg-[#2c3e2a] px-4 overflow-hidden transition-opacity duration-700 select-none">
 
-      <!-- SLIDING INNER CARD (Passcode Form) -->
-      <div id="letterCard" class="absolute inset-x-4 top-4 bottom-4 bg-[#fbf9f5] rounded-xl p-6 text-center flex flex-col justify-between shadow-md transition-all duration-700 ease-out z-10 translate-y-0 opacity-0 pointer-events-none border border-[#e5dfd3] cursor-default">
-        <div class="space-y-1">
-          <span class="font-starwars text-[10px] tracking-[0.25em] lowercase text-[#6e7861] block">restricted transmission</span>
-          <h3 class="font-serif text-2xl text-[#2c3e2a] font-normal not-italic">Allied Clearance</h3>
-          <p class="text-[11px] text-[#5e6553] font-sans">Enter the passcode from your invitation card</p>
-        </div>
+    <!-- Subtle Starbird Watermark Behind Terminal -->
+    <img 
+      src="Rebel_Alliance_(red).svg.webp" 
+      alt="" 
+      class="w-[320px] sm:w-[460px] opacity-[0.07] pointer-events-none select-none absolute"
+      style="filter: grayscale(100%) brightness(2);"
+    />
 
-        <form id="gatekeeperForm" class="space-y-2.5 my-auto">
-          <input 
-            type="password" 
-            id="gatekeeperInput" 
-            placeholder="Enter Passcode" 
-            class="w-full px-4 py-2.5 rounded-full bg-[#f0ede6] border border-[#d6cfc0] text-center text-sm tracking-widest text-[#2c3e2a] placeholder-[#8c977d] focus:outline-none focus:ring-1 focus:ring-[#6e7861] font-mono shadow-inner"
-            required
-            autocomplete="off"
-          />
-          <p id="gatekeeperError" class="text-[11px] text-rose-500 font-sans hidden">
-            Incorrect passcode. Access denied.
-          </p>
-          <button 
-            type="submit" 
-            class="w-full py-2.5 rounded-full bg-[#5e6553] hover:bg-[#434b3c] text-xs uppercase tracking-widest font-semibold text-[#fffaf2] transition shadow font-sans"
-          >
-            Enter Mission
-          </button>
-        </form>
-
-        <p class="text-[10px] text-[#8c977d] font-sans">Damlanur &amp; Luka · 27 August 2027</p>
-      </div>
-
-      <!-- FRONT POCKET (Folds) -->
-      <div class="absolute inset-0 z-20 pointer-events-none overflow-hidden rounded-2xl">
-        <svg viewBox="0 0 400 300" preserveAspectRatio="none" class="w-full h-full fill-[#98a388] drop-shadow-md">
-          <polygon points="0,0 200,160 0,300" fill="#939f83" />
-          <polygon points="400,0 200,160 400,300" fill="#939f83" />
-          <polygon points="0,300 400,300 200,140" fill="#8c977d" />
-        </svg>
-      </div>
-
-      <!-- TOP FOLDING FLAP -->
-      <div id="envelopeFlap" class="absolute inset-x-0 top-0 h-1/2 z-30 origin-top transition-all duration-700 ease-in-out pointer-events-none">
-        <svg viewBox="0 0 400 150" preserveAspectRatio="none" class="w-full h-full fill-[#a3af92] drop-shadow-[0_8px_14px_rgba(0,0,0,0.18)]">
-          <polygon points="0,0 400,0 200,150" />
-        </svg>
-
-        <!-- Owl Post Header in Harry Potter Font -->
-        <div class="absolute inset-x-0 top-6 text-center pointer-events-none">
-          <p class="font-harrypotter text-[9px] sm:text-[10px] tracking-[0.25em] text-[#fffaf2]/90 drop-shadow-sm">
-            Delivered by Owl Post
-          </p>
-        </div>
-
-        <!-- 3D Cameo Wax Seal -->
-        <div id="waxSealBtn" class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 transition-all duration-300">
-          <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#fdfbf7] flex flex-col items-center justify-center select-none shadow-[0_8px_18px_rgba(0,0,0,0.22),0_2px_4px_rgba(0,0,0,0.12),inset_0_3px_5px_rgba(255,255,255,0.95),inset_0_-3px_6px_rgba(0,0,0,0.12)] border border-[#ece4d4]">
-            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-full flex flex-col items-center justify-center border border-[#dfd6c4]/80 shadow-[inset_0_2px_4px_rgba(0,0,0,0.12),0_1px_1px_rgba(255,255,255,0.8)]">
-              <span class="font-serif not-italic text-xs sm:text-sm text-[#5e6553] font-bold leading-none drop-shadow-[0_1px_0_rgba(255,255,255,0.85)]">
-                D&amp;L
-              </span>
-              <span class="text-[7px] tracking-widest text-[#7a856c] mt-0.5 font-sans font-medium drop-shadow-[0_1px_0_rgba(255,255,255,0.7)]">
-                2021
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- SUBTLE BOTTOM TAP HINT -->
-      <div id="openHint" class="absolute -bottom-8 inset-x-0 text-center pointer-events-none transition-opacity duration-300">
-        <span class="text-[10px] tracking-[0.25em] uppercase text-[#5e6553]/80 font-sans font-medium">
-          Tap to open &darr;
+    <!-- Frosted Terminal Card -->
+    <div id="terminalCard" class="relative z-10 w-full max-w-[400px] bg-[#3e5236]/80 backdrop-blur-md rounded-2xl p-8 text-center border border-[#c2c395]/30 shadow-2xl space-y-5 text-[#fffaf2]">
+      <div class="space-y-2">
+        <span class="font-mono text-[10px] tracking-[0.28em] uppercase text-[#c2c395] block">
+          // Incoming Transmission
         </span>
+        <h3 class="font-starwars text-xl sm:text-2xl tracking-[0.18em] lowercase text-[#fffaf2]">
+          allied clearance
+        </h3>
+        <p class="text-[11px] text-[#dce5d6]/80 font-sans">
+          Enter your given code from the invitation to decrypt website
+        </p>
       </div>
 
+      <form id="gatekeeperForm" class="space-y-3">
+        <input 
+          type="password" 
+          id="gatekeeperInput" 
+          placeholder="ENTER CODE" 
+          class="w-full px-4 py-3 rounded-xl bg-[#2c3e2a]/80 border border-[#c2c395]/40 text-center text-sm tracking-widest text-[#fffaf2] placeholder-[#c2c395]/50 focus:outline-none focus:ring-1 focus:ring-[#c2c395] font-mono shadow-inner"
+          required
+          autocomplete="off"
+        />
+      
+<p id="gatekeeperError" class="text-[11px] text-rose-300 font-mono hidden">
+          ACCESS DENIED · INVALID CODE
+        </p>
+        <button>
+      
+          type="submit" 
+          class="w-full py-3 rounded-xl bg-[#c2c395] hover:bg-[#d3d4a9] text-xs uppercase tracking-[0.2em] font-semibold text-[#2c3e2a] transition shadow font-sans"
+        >
+          Decrypt Transmission
+        </button>
+      </form>
+
+      <p class="text-[10px] text-[#c2c395]/70 font-mono tracking-widest">
+        D&amp;L · 27.08.2027 · VENRAY
+      </p>
     </div>
   </div>
 
@@ -1135,22 +1101,16 @@
       });
     }
 
-    // 7. Stationery Envelope Unlock Logic
+   // 7. Rebel Holoterminal Unlock Logic
     (function() {
       const SECRET_CODE = "ihavefriendseverywhere";
 
       const gatekeeper = document.getElementById("gatekeeper");
-      const envelopeContainer = document.getElementById("envelopeContainer");
-      const envelopeFlap = document.getElementById("envelopeFlap");
-      const letterCard = document.getElementById("letterCard");
-      const waxSealBtn = document.getElementById("waxSealBtn");
-      const openHint = document.getElementById("openHint");
+      const terminalCard = document.getElementById("terminalCard");
       const siteContent = document.getElementById("siteContent");
       const form = document.getElementById("gatekeeperForm");
       const input = document.getElementById("gatekeeperInput");
       const errorMsg = document.getElementById("gatekeeperError");
-
-      let isOpen = false;
 
       function unlockDirectly() {
         gatekeeper.style.display = "none";
@@ -1164,44 +1124,18 @@
         document.body.classList.add("overflow-hidden");
       }
 
-      // Tapping anywhere on the envelope triggers open
-      function openEnvelope() {
-        if (isOpen) return;
-        isOpen = true;
-
-        // Flip flap open & fade seal and hint
-        envelopeFlap.style.transform = "rotateX(180deg) translateY(10px)";
-        envelopeFlap.style.zIndex = "5";
-        if (waxSealBtn) waxSealBtn.style.opacity = "0";
-        if (openHint) openHint.style.opacity = "0";
-
-        // Slide card out & focus input
-        setTimeout(() => {
-          letterCard.classList.remove("opacity-0", "pointer-events-none");
-          letterCard.style.transform = "translateY(-75px)";
-          letterCard.style.zIndex = "40";
-          input.focus();
-        }, 300);
-      }
-
-      envelopeContainer.addEventListener("click", openEnvelope);
-
-      letterCard.addEventListener("click", function(e) {
-        e.stopPropagation();
-      });
-
       // Submit passcode
       form.addEventListener("submit", function(e) {
         e.preventDefault();
         if (input.value.trim().toLowerCase() === SECRET_CODE) {
           sessionStorage.setItem("rebel_access", "granted");
-          
-          envelopeContainer.style.transform = "scale(0.92)";
+
+          if (terminalCard) terminalCard.style.transform = "scale(0.96)";
           gatekeeper.classList.add("opacity-0");
 
           setTimeout(() => {
             unlockDirectly();
-          }, 600);
+          }, 650);
         } else {
           errorMsg.classList.remove("hidden");
           input.value = "";
