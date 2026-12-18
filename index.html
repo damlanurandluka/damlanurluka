@@ -222,7 +222,7 @@
                 Our Story
               </h2>
               <p>
-                We've been on the run for six years; ever since our paths crossed in Sweden. Since then, we joined forces, survived school, narrowly dodged a one-way ticket to Azkaban, and slipped across the border to build a secret hideout in the Netherlands with our two Master Jedis, Obi and Stitch.
+                We've been on the run for six years; ever since our paths crossed in Sweden. Since then, we joined forces, survived school, narrowly dodged a one-way ticket to Azkaban, and slipped across the border to build a secret hideout in the Netherlands with our two Jedi Masters, Obi and Stitch.
               </p>
               <p>
                 Now we're making it official: <strong>we're getting married!</strong> If you decide not to turn us in to the Ministry of Magic for the reward, come find us under the trees for our ceremony. No big traditions, just signing the papers, tying the knot, sharing good food, and celebrating with our favorite people under the stars.
@@ -292,12 +292,12 @@
 
             <div class="mb-2">
               <span id="eggBadge" class="inline-block px-3.5 py-1 rounded-full bg-[#5e6553] border border-oliveSoft/30 text-[10px] uppercase tracking-[0.2em] text-oliveSoft font-semibold font-sans">
-                Still Hatching
+            Balancing the Force              
               </span>
             </div>
 
             <h3 class="text-2xl sm:text-3xl text-[#fffaf2] font-semibold font-serif not-italic mb-2">
-            balancing the forces
+            Still Hatching
             </h3>
 
             <p id="eggHint" class="text-xs sm:text-sm text-oliveSoft font-sans flex items-center justify-center gap-2">
@@ -308,7 +308,7 @@
             <!-- Hidden Secret Message Revealed on Tap -->
             <div id="eggSecret" class="hidden mt-6 pt-6 border-t border-oliveSoft/30 text-left sm:text-center space-y-3 font-sans font-normal text-softSage">
               <div class="inline-block px-3 py-1 rounded bg-[#5e6553]/80 border border-oliveSoft/40 text-[10px] font-mono uppercase tracking-[0.2em] text-softSage">
-                Scan Complete
+                Inspection Complete
               </div>
 
               <p class="text-sm text-softSage leading-relaxed">
@@ -316,11 +316,11 @@
               </p>
 
               <p class="text-sm text-softSage leading-relaxed">
-                Roughly planned, the day begins around 13:00 at Odapark and continues later at our home in Leunen.
+                The day kicks off around 13:00 at Odapark and continues later at our home in Leunen.
               </p>
 
               <p class="text-xs text-softSage italic pt-1">
-                Your official day schedule will be sent 1–2 months before August 27, 2027.
+                Your official day schedule will be sent 1–2 months before 27 August , 2027.
               </p>
             </div>
           </div>
@@ -905,6 +905,8 @@
       const egg = document.getElementById('eggIcon');
       const badge = document.getElementById('eggBadge');
 
+      if (!card || !secret || !hint || !crack || !egg || !badge) return;
+
       const isHidden = secret.classList.contains('hidden');
 
       if (isHidden) {
@@ -913,7 +915,7 @@
         hint.classList.add('hidden');
         crack.style.opacity = '1';
         egg.style.transform = 'scale(1.06)';
-        badge.textContent = 'Egg Inspected';
+        badge.textContent = 'Inspection Complete';
         card.setAttribute('aria-expanded', 'true');
       } else {
         secret.classList.add('hidden');
@@ -921,11 +923,23 @@
         hint.classList.remove('hidden');
         crack.style.opacity = '0';
         egg.style.transform = 'scale(1)';
-        badge.textContent = 'Still Hatching';
+        badge.textContent = 'Balancing the Force';
         card.setAttribute('aria-expanded', 'false');
       }
     }
 
+    // Keyboard support for #eggCard (Enter / Space)
+    const eggCard = document.getElementById('eggCard');
+    if (eggCard) {
+      eggCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          inspectEgg();
+        }
+      });
+    }
+
+    
     // 0b. Mischief Managed Footer Easter Egg
     function toggleMischief() {
       const el = document.getElementById('mischiefToggle');
